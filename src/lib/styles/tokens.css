@@ -1,0 +1,99 @@
+/* ==========================================================================
+   Vértice UI — Design Tokens & CSS Variables
+   Personalize qualquer tema sobrescrevendo estas variáveis no :root ou .dark
+   ========================================================================== */
+
+:root {
+  /* Tipografia */
+  --ui-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --ui-font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --ui-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Superfícies & Neutros (60% canvas / 30% superfícies estruturais) */
+  --ui-bg: #f8fafc;
+  --ui-surface: #ffffff;
+  --ui-surface-subtle: #f1f5f9;
+  --ui-surface-elevated: #ffffff;
+
+  /* Tipografia & Contraste WCAG AA */
+  --ui-text: #0f172a;
+  --ui-text-secondary: #334155;
+  --ui-text-muted: #64748b;
+
+  /* Bordas */
+  --ui-border: #e2e8f0;
+  --ui-border-strong: #cbd5e1;
+
+  /* Cor Primária (10% orçamento de destaque) */
+  --ui-primary: #1d4ed8;
+  --ui-primary-hover: #1e40af;
+  --ui-primary-soft: rgba(29, 78, 216, 0.1);
+  --ui-primary-foreground: #ffffff;
+
+  /* Cores Semânticas */
+  --ui-success: #15803d;
+  --ui-success-soft: rgba(21, 128, 61, 0.1);
+  --ui-success-text: #166534;
+
+  --ui-warning: #b45309;
+  --ui-warning-soft: rgba(180, 83, 9, 0.12);
+  --ui-warning-text: #92400e;
+
+  --ui-danger: #b91c1c;
+  --ui-danger-soft: rgba(185, 28, 28, 0.1);
+  --ui-danger-text: #991b1b;
+
+  --ui-info: #0369a1;
+  --ui-info-soft: rgba(3, 105, 161, 0.1);
+  --ui-info-text: #075985;
+
+  /* Escala de Raios de Borda */
+  --ui-radius-base: 8px;
+  --ui-radius-sm: calc(var(--ui-radius-base) * 0.5);
+  --ui-radius-md: var(--ui-radius-base);
+  --ui-radius-lg: calc(var(--ui-radius-base) * 1.5);
+  --ui-radius-xl: calc(var(--ui-radius-base) * 2);
+
+  /* Anel de Foco Acessível */
+  --ui-ring: var(--ui-primary);
+  --ui-shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.04);
+  --ui-shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+}
+
+.dark {
+  --ui-bg: #0b0f17;
+  --ui-surface: #111827;
+  --ui-surface-subtle: #1e293b;
+  --ui-surface-elevated: #161f30;
+
+  --ui-text: #f8fafc;
+  --ui-text-secondary: #cbd5e1;
+  --ui-text-muted: #94a3b8;
+
+  --ui-border: #1e293b;
+  --ui-border-strong: #334155;
+
+  --ui-primary: #3b82f6;
+  --ui-primary-hover: #60a5fa;
+  --ui-primary-soft: rgba(59, 130, 246, 0.16);
+  --ui-primary-foreground: #ffffff;
+
+  --ui-success: #22c55e;
+  --ui-success-soft: rgba(34, 197, 94, 0.14);
+  --ui-success-text: #86efac;
+
+  --ui-warning: #f59e0b;
+  --ui-warning-soft: rgba(245, 158, 11, 0.15);
+  --ui-warning-text: #fcd34d;
+
+  --ui-danger: #ef4444;
+  --ui-danger-soft: rgba(239, 68, 68, 0.15);
+  --ui-danger-text: #fca5a5;
+
+  --ui-info: #38bdf8;
+  --ui-info-soft: rgba(56, 189, 248, 0.14);
+  --ui-info-text: #7dd3fc;
+
+  --ui-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.25);
+  --ui-shadow-md: 0 16px 32px -8px rgba(0, 0, 0, 0.45);
+}

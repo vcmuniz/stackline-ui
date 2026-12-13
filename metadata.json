@@ -1,0 +1,6 @@
+{
+  "name": "Vértice UI",
+  "description": "Biblioteca de componentes React acessível com Tailwind CSS, tema via variáveis CSS, modo escuro nativo, compilação Vite e templates corporativos prontos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

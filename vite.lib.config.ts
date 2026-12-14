@@ -10,7 +10,7 @@ export default defineConfig({
       entry: path.resolve(import.meta.dirname, 'src/lib/index.ts'),
       name: 'VerticeUI',
       formats: ['es', 'cjs'],
-      fileName: (format) => `vertice-ui.${format === 'es' ? 'mjs' : 'cjs'}`,
+      fileName: (format) => `stackline-ui.${format === 'es' ? 'mjs' : 'cjs'}`,
     },
     rollupOptions: {
       external: ['react', 'react-dom', 'react/jsx-runtime', 'lucide-react'],
